@@ -1,0 +1,9 @@
+citHeader("To cite GOplot in publications use:")
+
+bibentry(
+  bibtype = "Article",
+  title = "GOplot: an R package for visually combining expression data with functional analysis",
+  author = c(person("Wencke", "Walter"), person("Fatima", "Sanchez-Cabo"), person("Mercedes", "Ricote")),
+  journal = "Bioinformatics",
+  year = "2015"
+)
